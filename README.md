@@ -2,8 +2,7 @@
 
 An interactive Power BI dashboard for a portfolio of 99 projects. It shows what the projects earn and cost, how many are finished, which ones are stuck, and who is managing them.
 
-![Performance page](images/01-performance.png)
-
+sc1.png
 ## Overview
 
 I built this by following a YouTube tutorial by Eng. Hossam, then spent extra time on one question: if I were the manager, what would I want to know that this dashboard does not tell me? The question I kept coming back to was **where is the work moving, and where is it stuck?**
